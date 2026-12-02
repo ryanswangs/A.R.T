@@ -46,7 +46,7 @@ function Home() {
       <section className="hero">
         <div className="hero-content">
           <span className="eyebrow">
-            ART • CREATIVITY • EXPRESSION
+           A.R.T(change it later)
           </span>
 
           <h1>A.R.T</h1>
@@ -54,8 +54,7 @@ function Home() {
           <h2>Explore. Create. Be Inspired.</h2>
 
           <p>
-            Art is more than what we see.
-            It's what we feel, imagine and create.
+            everyone deserves to experience A.R.T 
           </p>
 
           <a href="/gallery" className="hero-button">
