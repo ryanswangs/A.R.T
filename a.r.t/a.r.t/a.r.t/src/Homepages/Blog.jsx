@@ -1,8 +1,8 @@
 function Blog(){
   return(
-    <P>
+    <div>
       
-    </P>
+    </div>
   )
 
 } export default Blog;
